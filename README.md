@@ -57,7 +57,7 @@ Structured internship notes, practical records, and project evidence covering AW
 ## Internships
 
 - **AWS Intern — EWB Edutech Private Limited:** AWS VPCs and peering, route tables, security groups, EC2 connectivity, SSH access, troubleshooting, and network recovery validation.
-- **DevOps Intern — November 2026 to Present:** Ongoing learning and practical evidence are documented in the [AWS & DevOps Internship Portfolio](https://github.com/sivakumar9867/AWS-DevOps-Internship).
+- **DevOps Intern — November 2026 to December 2026:** Completed internship work and practical evidence are documented in the [AWS & DevOps Internship Portfolio](https://github.com/sivakumar9867/AWS-DevOps-Internship).
 - **APSSDC — Python Internship:** Developed the Flask-based Marks Lab Studio marks calculator.
 - **Edunet Foundation — Machine Learning Internship:** Internship association.
 
