@@ -28,36 +28,40 @@ I enjoy building practical software, exploring AI and machine-learning applicati
 
 ## Featured Projects
 
-### [Mana Cinema — Telugu Movie Recommendation System](https://github.com/sivakumar9867/movie-recommendation-system)
+### [Secret Santa, Sorted — AWS Serverless Gift-Exchange Application](https://github.com/sivakumar9867/secret-santa-sorted)
 
-A Flask application for a curated catalogue of 500 Telugu films, with a local movie-poster collection and content-based recommendations using TF-IDF and cosine similarity. Explore movie-based, genre-based, or combined recommendation modes.
+Independently developed for Winter Hacks 2026 as the sole member of Team ByteForce. This browser-based application lets organisers create gift exchanges, add participants, and generate one-to-one assignments; participants use private links to view their draw and manage wishlists. Built with HTML, CSS, JavaScript, Python, AWS Lambda, API Gateway, DynamoDB, S3, CloudFront, and AWS SAM/CloudFormation.
 
-### [Employee Salary Prediction](https://github.com/sivakumar9867/Employee-Salary-Prediction)
+### [AWS VPC Peering — EWB Internship Project](https://github.com/sivakumar9867/EWB-AWS-Internship)
 
-An educational binary-classification project that assigns Adult Census records to the `<=50K` or `>50K` annual-income group. It compares KNN, Logistic Regression, and MLP using reusable preprocessing and evaluation.
-
-> **Responsible use:** This educational project is not exact salary regression and must not be used for hiring, employment, or compensation decisions.
-
-### [Marks Lab Studio — Marks Calculator Web Application](https://github.com/sivakumar9867/marks-calculator)
-
-A Flask marks calculator developed during the APSSDC Python internship. It calculates results for three subjects, validates entries in both the browser and server, presents an accessible result report, and supports printing.
-
-### [AWS VPC Peering — Internship Project](https://github.com/sivakumar9867/EWB-AWS-Internship)
-
-An AWS networking lab documenting two VPCs, VPC Peering, route tables, security groups, EC2 connectivity, SSH access through a proxy, and connectivity validation. The repository records a completed exercise; the infrastructure is not claimed to be currently deployed.
-
-### [SAP Generative AI Feedback Analyzer](https://github.com/sivakumar9867/sap-generative-ai-feedback-analyzer)
-
-A prompt-engineering project developed with SAP AI Launchpad Prompt Editor. Its documentation covers customer-feedback analysis instructions, structured response requirements, and comparisons of model responses. This is a documentation and evidence package, not an executable application or deployed service.
+An AWS networking project documenting two VPCs, a VPC Peering connection, reciprocal route-table entries, security-group rules, EC2 connectivity tests, and SSH access through a proxy. The repository includes troubleshooting, connectivity validation, and recovery evidence from the completed lab; it does not claim that the AWS resources are still deployed.
 
 ### [AWS & DevOps Internship Portfolio](https://github.com/sivakumar9867/AWS-DevOps-Internship)
 
-Structured internship notes, practical records, and project evidence covering AWS fundamentals, EC2, VPC networking, DevOps, CI/CD, and Docker. Practical work is distinguished in the repository from topics covered only in learning materials.
+A record of internship sessions, practical exercises, and project evidence. It includes an EC2 Apache web-server and file-transfer practical, learning notes on EC2 User Data, EBS volumes and snapshots, and a VPC-peering mini-project with its report and evidence. DevOps lifecycle, CI/CD, and Docker are documented as learning topics, not as a claim of a completed production pipeline or container deployment.
+
+### [Mana Cinema — Telugu Movie Recommendation System](https://github.com/sivakumar9867/movie-recommendation-system)
+
+A Flask application for browsing a curated catalogue of 500 Telugu films, with locally stored posters and content-based recommendations using TF-IDF and cosine similarity. It supports movie-based, genre-based, and combined recommendations, along with catalogue browsing and filtering.
+
+### [Employee Salary Prediction](https://github.com/sivakumar9867/Employee-Salary-Prediction)
+
+An educational binary-classification project that assigns Adult Census records to the `<=50K` or `>50K` annual-income group. It compares KNN, Logistic Regression, and MLP using reusable preprocessing and evaluation pipelines.
+
+> **Responsible use:** This educational project is not exact salary regression and must not be used for hiring, employment, or compensation decisions.
+
+### [SAP Generative AI Feedback Analyzer](https://github.com/sivakumar9867/sap-generative-ai-feedback-analyzer)
+
+A prompt-engineering project developed with SAP AI Launchpad Prompt Editor. It documents customer-feedback analysis instructions, structured response requirements, prompt development, model-response comparisons, and evidence limitations. This is a documentation and evidence package, not an executable application or deployed service.
+
+### [Marks Lab Studio — Marks Calculator Web Application](https://github.com/sivakumar9867/marks-calculator)
+
+A Flask marks calculator developed during the APSSDC Python internship. It calculates totals, averages, percentages, and subject-level pass status for three subjects, validates inputs in the browser and server, and provides a printable result report.
 
 ## Internships
 
-- **AWS Intern — EWB Edutech Private Limited:** AWS VPCs and peering, route tables, security groups, EC2 connectivity, SSH access, troubleshooting, and network recovery validation.
-- **DevOps Intern — November 2026 to December 2026:** Completed internship work and practical evidence are documented in the [AWS & DevOps Internship Portfolio](https://github.com/sivakumar9867/AWS-DevOps-Internship).
+- **AWS Intern — EWB Edutech Private Limited:** Completed an AWS networking project involving two VPCs, VPC Peering, reciprocal route-table configuration, security-group rules, EC2 connectivity testing, SSH/proxy access, and documented troubleshooting and recovery validation.
+- **DevOps Intern — November 2026 to December 2026:** Completed internship learning and practical exercises are documented in the [AWS & DevOps Internship Portfolio](https://github.com/sivakumar9867/AWS-DevOps-Internship), including EC2 work, a VPC-peering mini-project, and DevOps/CI/CD/Docker learning materials.
 - **APSSDC — Python Internship:** Developed the Flask-based Marks Lab Studio marks calculator.
 - **Edunet Foundation — Machine Learning Internship:** Internship association.
 
