@@ -9,23 +9,12 @@ Parul University · 2027
 
 Building practical software, exploring AI tools, and learning cloud technologies.
 
-<a href="https://github.com/sivakumar9867">
-  <img src="https://img.shields.io/github/followers/sivakumar9867?style=for-the-badge&label=FOLLOWERS&color=3B2630&logo=github&logoColor=white" alt="GitHub followers" />
-</a>
-<a href="https://github.com/sivakumar9867">
-  <img src="https://img.shields.io/github/stars/sivakumar9867?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&label=STARS&color=3B2630&logo=github&logoColor=white" alt="GitHub stars" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=sivakumar9867&style=for-the-badge&color=3B2630&label=PROFILE+VIEWS" alt="Profile views" />
-
-<a href="https://sivakumar.tech">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-sivakumar.tech-BB8793?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" />
-</a>
 
 </div>
 
 ---
 
-## 🌸 About Me
+<h1 align="center">👨‍💻 About Me</h1>
 
 <table>
   <tr>
@@ -46,35 +35,35 @@ Building practical software, exploring AI tools, and learning cloud technologies
 
 ---
 
-## 🧰 Tech Stack & Tools
+<h1 align="center">🧰 Tech Stack &amp; Tools</h1>
 
 <div align="center">
 
-### Programming Languages
+<h2 align="center">Programming Languages</h2>
 
 <img src="https://img.shields.io/badge/C-28212A?style=for-the-badge&logo=c&logoColor=A8C7FA" alt="C" />
 <img src="https://img.shields.io/badge/C%2B%2B-28212A?style=for-the-badge&logo=cplusplus&logoColor=A8C7FA" alt="C++" />
 <img src="https://img.shields.io/badge/Python-28212A?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-28212A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 
-### Frontend Development
+<h2 align="center">Frontend Development</h2>
 
 <img src="https://img.shields.io/badge/HTML5-28212A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-28212A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
 
-### Backend Development
+<h2 align="center">Backend Development</h2>
 
 <img src="https://img.shields.io/badge/Python-28212A?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
 <img src="https://img.shields.io/badge/Flask-28212A?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask" />
 
-### AI & Productivity
+<h2 align="center">AI & Productivity</h2>
 
 <img src="https://img.shields.io/badge/Machine_Learning-28212A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Machine Learning" />
 <img src="https://img.shields.io/badge/Scikit--learn-28212A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn" />
 <img src="https://img.shields.io/badge/Generative_AI-28212A?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="Generative AI" />
 <img src="https://img.shields.io/badge/SAP_AI-28212A?style=for-the-badge&logo=sap&logoColor=00AEEF" alt="SAP AI" />
 
-### Cloud & Infrastructure
+<h2 align="center">Cloud & Infrastructure</h2>
 
 <img src="https://img.shields.io/badge/AWS-28212A?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS" />
 <img src="https://img.shields.io/badge/EC2-28212A?style=for-the-badge&logo=amazonec2&logoColor=FF9900" alt="Amazon EC2" />
@@ -84,7 +73,7 @@ Building practical software, exploring AI tools, and learning cloud technologies
 <img src="https://img.shields.io/badge/Lambda-28212A?style=for-the-badge&logo=awslambda&logoColor=FF9900" alt="AWS Lambda" />
 <img src="https://img.shields.io/badge/DynamoDB-28212A?style=for-the-badge&logo=amazondynamodb&logoColor=FF9900" alt="Amazon DynamoDB" />
 
-### Tools & Platforms
+<h2 align="center">Tools & Platforms</h2>
 
 <img src="https://img.shields.io/badge/Git-28212A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-28212A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
@@ -94,7 +83,7 @@ Building practical software, exploring AI tools, and learning cloud technologies
 
 ---
 
-## 🚀 What I Do
+<h1 align="center">🚀 What I Do</h1>
 
 | Area | What I Do |
 |:---|:---|
@@ -106,7 +95,7 @@ Building practical software, exploring AI tools, and learning cloud technologies
 
 ---
 
-## 🌐 My Latest Portfolio
+<h1 align="center">🌐 My Latest Portfolio</h1>
 
 My portfolio brings together selected projects, AWS practical labs, internship experience, certificates, and technical case studies.
 
@@ -121,7 +110,7 @@ My portfolio brings together selected projects, AWS practical labs, internship e
 
 </div>
 
-### Selected Work
+<h2 align="center">Selected Work</h2>
 
 - [SAP Generative AI Feedback Analyzer](https://github.com/sivakumar9867/sap-generative-ai-feedback-analyzer) — SAP AI Launchpad Prompt Editor workflow for structured customer-feedback analysis and issue prioritization.
 - [Secret Santa, Sorted](https://github.com/sivakumar9867/secret-santa-sorted) — browser-based gift-exchange application built with AWS Lambda, API Gateway, DynamoDB, S3, and CloudFront.
@@ -131,7 +120,7 @@ My portfolio brings together selected projects, AWS practical labs, internship e
 
 ---
 
-## 📊 GitHub Analytics
+<h1 align="center">📊 GitHub Analytics</h1>
 
 <div align="center">
 
@@ -152,7 +141,7 @@ My portfolio brings together selected projects, AWS practical labs, internship e
 
 ---
 
-## 📬 Connect With Me
+<h1 align="center">📬 Connect With Me</h1>
 
 <div align="center">
 
