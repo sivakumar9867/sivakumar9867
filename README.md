@@ -146,9 +146,9 @@ My portfolio brings together selected projects, AWS practical labs, internship e
 <div align="center">
 
 <a href="https://sivakumar.tech"><img src="https://img.shields.io/badge/Portfolio-BB8793?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/sivakumar986"><img src="https://img.shields.io/badge/LinkedIn-28212A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/sivakumar986"><img src="https://cdn.simpleicons.org/linkedin/0A66C2?viewbox=auto" alt="LinkedIn logo" height="18" />&nbsp;<img src="https://img.shields.io/badge/LINKEDIN-28212A?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://instagram.com/siva.moments"><img src="https://img.shields.io/badge/Instagram-28212A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
-<a href="mailto:sivakumar986@outlook.com"><img src="https://img.shields.io/badge/Email-28212A?style=for-the-badge&logo=microsoftoutlook&logoColor=0078D4" alt="Email" /></a>
+<a href="mailto:sivakumar986@outlook.com"><img src="https://api.iconify.design/mdi/email.svg?color=%230078D4" alt="Email envelope logo" height="18" />&nbsp;<img src="https://img.shields.io/badge/EMAIL-28212A?style=for-the-badge" alt="Email" /></a>
 
 </div>
 
