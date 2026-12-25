@@ -1,81 +1,172 @@
 <div align="center">
 
-# Siva Kumar
+# Hey there, I'm Siva Kumar 👋
 
-### B.Tech, Computer Science & Engineering — Artificial Intelligence
-**Parul University · 2027**
+### Computer Science Student · AI & Software Development
 
-Software Development · Artificial Intelligence · Machine Learning · Cloud Technologies
+**B.Tech, Computer Science & Engineering — Artificial Intelligence**  
+Parul University · 2027
 
-I enjoy building practical software, exploring AI and machine-learning applications, and developing my skills in cloud infrastructure and DevOps.
+Building practical software, exploring AI tools, and learning cloud technologies.
 
-<img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-<img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white">
-<img alt="Scikit--learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white">
-<img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white">
+<a href="https://github.com/sivakumar9867">
+  <img src="https://img.shields.io/github/followers/sivakumar9867?style=for-the-badge&label=FOLLOWERS&color=3B2630&logo=github&logoColor=white" alt="GitHub followers" />
+</a>
+<a href="https://github.com/sivakumar9867">
+  <img src="https://img.shields.io/github/stars/sivakumar9867?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&label=STARS&color=3B2630&logo=github&logoColor=white" alt="GitHub stars" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=sivakumar9867&style=for-the-badge&color=3B2630&label=PROFILE+VIEWS" alt="Profile views" />
+
+<a href="https://sivakumar.tech">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-sivakumar.tech-BB8793?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" />
+</a>
 
 </div>
 
-## Technical Skills
+---
 
-- **Programming:** C++, C, Python
-- **Computer Science:** Data Structures & Algorithms, OOP, problem-solving, debugging, software testing
-- **Web Development:** Flask, HTML, CSS
-- **AI and Machine Learning:** Machine Learning, Generative AI, prompt engineering, Scikit-learn
-- **Cloud and Tools:** AWS, Amazon EC2, Amazon VPC, VPC Peering, Git, GitHub
-- **Currently learning:** DevOps lifecycle, CI/CD concepts, Docker
+## 🌸 About Me
 
-## Featured Projects
+<table>
+  <tr>
+    <td>
+      <h3>Hey! I'm Derangula Siva Kumar 👋</h3>
+      <p>I'm a Computer Science & Engineering (Artificial Intelligence) student at Parul University. I enjoy building practical software, exploring AI and machine-learning applications, and developing my skills in cloud infrastructure and DevOps.</p>
+      <ul>
+        <li>💻 Building practical software and web applications.</li>
+        <li>🤖 Exploring Machine Learning and Generative AI.</li>
+        <li>☁️ Practising AWS infrastructure and networking, including VPC Peering and EC2 connectivity.</li>
+        <li>🛠️ Learning DevOps workflows, CI/CD concepts, and Docker.</li>
+        <li>🧠 Strengthening problem-solving and DSA with C++.</li>
+        <li>📚 Certified SAP Generative AI Developer; NPTEL Elite certificate in IoT.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-### [Secret Santa, Sorted — AWS Serverless Gift-Exchange Application](https://github.com/sivakumar9867/secret-santa-sorted)
+---
 
-Independently developed for Winter Hacks 2026 as the sole member of Team ByteForce. This browser-based application lets organisers create gift exchanges, add participants, and generate one-to-one assignments; participants use private links to view their draw and manage wishlists. Built with HTML, CSS, JavaScript, Python, AWS Lambda, API Gateway, DynamoDB, S3, CloudFront, and AWS SAM/CloudFormation.
+## 🧰 Tech Stack & Tools
 
-### [AWS VPC Peering — EWB Internship Project](https://github.com/sivakumar9867/EWB-AWS-Internship)
+<div align="center">
 
-An AWS networking project documenting two VPCs, a VPC Peering connection, reciprocal route-table entries, security-group rules, EC2 connectivity tests, and SSH access through a proxy. The repository includes troubleshooting, connectivity validation, and recovery evidence from the completed lab; it does not claim that the AWS resources are still deployed.
+### Programming Languages
 
-### [AWS & DevOps Internship Portfolio](https://github.com/sivakumar9867/AWS-DevOps-Internship)
+<img src="https://img.shields.io/badge/C-28212A?style=for-the-badge&logo=c&logoColor=A8C7FA" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-28212A?style=for-the-badge&logo=cplusplus&logoColor=A8C7FA" alt="C++" />
+<img src="https://img.shields.io/badge/Python-28212A?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-28212A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 
-A record of internship sessions, practical exercises, and project evidence. It includes an EC2 Apache web-server and file-transfer practical, learning notes on EC2 User Data, EBS volumes and snapshots, and a VPC-peering mini-project with its report and evidence. DevOps lifecycle, CI/CD, and Docker are documented as learning topics, not as a claim of a completed production pipeline or container deployment.
+### Frontend Development
 
-### [Mana Cinema — Telugu Movie Recommendation System](https://github.com/sivakumar9867/movie-recommendation-system)
+<img src="https://img.shields.io/badge/HTML5-28212A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-28212A?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
 
-A Flask application for browsing a curated catalogue of 500 Telugu films, with locally stored posters and content-based recommendations using TF-IDF and cosine similarity. It supports movie-based, genre-based, and combined recommendations, along with catalogue browsing and filtering.
+### Backend Development
 
-### [Employee Salary Prediction](https://github.com/sivakumar9867/Employee-Salary-Prediction)
+<img src="https://img.shields.io/badge/Python-28212A?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-28212A?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask" />
 
-An educational binary-classification project that assigns Adult Census records to the `<=50K` or `>50K` annual-income group. It compares KNN, Logistic Regression, and MLP using reusable preprocessing and evaluation pipelines.
+### AI & Productivity
 
-> **Responsible use:** This educational project is not exact salary regression and must not be used for hiring, employment, or compensation decisions.
+<img src="https://img.shields.io/badge/Machine_Learning-28212A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Scikit--learn-28212A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn" />
+<img src="https://img.shields.io/badge/Generative_AI-28212A?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="Generative AI" />
+<img src="https://img.shields.io/badge/SAP_AI-28212A?style=for-the-badge&logo=sap&logoColor=00AEEF" alt="SAP AI" />
 
-### [SAP Generative AI Feedback Analyzer](https://github.com/sivakumar9867/sap-generative-ai-feedback-analyzer)
+### Cloud & Infrastructure
 
-A prompt-engineering project developed with SAP AI Launchpad Prompt Editor. It documents customer-feedback analysis instructions, structured response requirements, prompt development, model-response comparisons, and evidence limitations. This is a documentation and evidence package, not an executable application or deployed service.
+<img src="https://img.shields.io/badge/AWS-28212A?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS" />
+<img src="https://img.shields.io/badge/EC2-28212A?style=for-the-badge&logo=amazonec2&logoColor=FF9900" alt="Amazon EC2" />
+<img src="https://img.shields.io/badge/VPC_and_Peering-28212A?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="VPC and VPC Peering" />
+<img src="https://img.shields.io/badge/S3-28212A?style=for-the-badge&logo=amazons3&logoColor=FF9900" alt="Amazon S3" />
+<img src="https://img.shields.io/badge/CloudFront-28212A?style=for-the-badge&logo=amazoncloudfront&logoColor=FF9900" alt="Amazon CloudFront" />
+<img src="https://img.shields.io/badge/Lambda-28212A?style=for-the-badge&logo=awslambda&logoColor=FF9900" alt="AWS Lambda" />
+<img src="https://img.shields.io/badge/DynamoDB-28212A?style=for-the-badge&logo=amazondynamodb&logoColor=FF9900" alt="Amazon DynamoDB" />
 
-### [Marks Lab Studio — Marks Calculator Web Application](https://github.com/sivakumar9867/marks-calculator)
+### Tools & Platforms
 
-A Flask marks calculator developed during the APSSDC Python internship. It calculates totals, averages, percentages, and subject-level pass status for three subjects, validates inputs in the browser and server, and provides a printable result report.
+<img src="https://img.shields.io/badge/Git-28212A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-28212A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+<img src="https://img.shields.io/badge/Docker-28212A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
 
-## Internships
+</div>
 
-- **AWS Intern — EWB Edutech Private Limited:** Completed an AWS networking project involving two VPCs, VPC Peering, reciprocal route-table configuration, security-group rules, EC2 connectivity testing, SSH/proxy access, and documented troubleshooting and recovery validation.
-- **DevOps Intern — November 2026 to December 2026:** Completed internship learning and practical exercises are documented in the [AWS & DevOps Internship Portfolio](https://github.com/sivakumar9867/AWS-DevOps-Internship), including EC2 work, a VPC-peering mini-project, and DevOps/CI/CD/Docker learning materials.
-- **APSSDC — Python Internship:** Developed the Flask-based Marks Lab Studio marks calculator.
-- **Edunet Foundation — Machine Learning Internship:** Internship association.
+---
 
-## Certifications
+## 🚀 What I Do
 
-- **SAP Certified — SAP Generative AI Developer:** 100% score.
-- **NPTEL — Internet of Things (IoT):** 62%.
+| Area | What I Do |
+|:---|:---|
+| 🌐 **Web Development** | Build practical web applications using Python, Flask, HTML, and CSS. |
+| 🤖 **AI & Machine Learning** | Develop ML projects such as Adult Census income classification using KNN, Logistic Regression, and MLP; explore Generative AI workflows. |
+| ☁️ **Cloud Infrastructure** | Practise AWS EC2, VPCs, VPC Peering, route tables, security groups, and connectivity validation. |
+| ⚙️ **DevOps & Tools** | Build familiarity with Git, GitHub, CI/CD concepts, and Docker through internship learning and practical work. |
+| 🧩 **Problem Solving** | Strengthen C++ programming, Data Structures & Algorithms, debugging, and software testing. |
 
-## Current Focus
+---
 
-Building DSA and problem-solving skills with C++; developing software and practical Python applications; exploring Machine Learning and Generative AI; learning AWS cloud infrastructure and networking; and progressing with DevOps, CI/CD, and Docker.
+## 🌐 My Latest Portfolio
 
-## Connect
+My portfolio brings together selected projects, AWS practical labs, internship experience, certificates, and technical case studies.
 
-- [Portfolio](https://sivakumar.tech)
-- [LinkedIn](https://linkedin.com/in/sivakumar986)
-- [GitHub](https://github.com/sivakumar9867)
+<div align="center">
+
+<a href="https://sivakumar.tech">
+  <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-sivakumar.tech-BB8793?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" />
+</a>
+<a href="https://github.com/sivakumar9867">
+  <img src="https://img.shields.io/badge/VIEW_GITHUB_PROJECTS-28212A?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub projects" />
+</a>
+
+</div>
+
+### Selected Work
+
+- [SAP Generative AI Feedback Analyzer](https://github.com/sivakumar9867/sap-generative-ai-feedback-analyzer) — SAP AI Launchpad Prompt Editor workflow for structured customer-feedback analysis and issue prioritization.
+- [Secret Santa, Sorted](https://github.com/sivakumar9867/secret-santa-sorted) — browser-based gift-exchange application built with AWS Lambda, API Gateway, DynamoDB, S3, and CloudFront.
+- [Mana Cinema](https://github.com/sivakumar9867/movie-recommendation-system) — Flask-based Telugu movie discovery and content-based recommendation application using TF-IDF and cosine similarity.
+- [Employee Salary Prediction](https://github.com/sivakumar9867/Employee-Salary-Prediction) — educational Adult Census binary income classification using KNN, Logistic Regression, and MLP.
+- [AWS VPC Peering — EWB Internship Project](https://github.com/sivakumar9867/EWB-AWS-Internship) — documented VPC Peering, route-table configuration, security-group rules, and EC2 connectivity validation.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/sivakumar9867">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=sivakumar9867&show_icons=true&include_all_commits=true&hide_rank=true&hide=contribs&theme=dark_github&border_color=6B4651&title_color=E7AAB7&icon_color=E7AAB7&text_color=E8DDE0&bg_color=21191D" />
+    <img height="180" alt="Siva Kumar's GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=sivakumar9867&show_icons=true&include_all_commits=true&hide_rank=true&hide=contribs&theme=light_github&border_color=E8D8DC&title_color=8D4053&icon_color=8D4053&text_color=4B3D41&bg_color=FFFFFF" />
+  </picture>
+</a>
+<a href="https://github.com/sivakumar9867">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=sivakumar9867&layout=compact&langs_count=6&card_width=420&hide_border=false&theme=dark_github&border_color=6B4651&title_color=E7AAB7&text_color=E8DDE0&bg_color=21191D" />
+    <img height="180" alt="Siva Kumar's most used programming languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=sivakumar9867&layout=compact&langs_count=6&card_width=420&hide_border=false&theme=light_github&border_color=E8D8DC&title_color=8D4053&text_color=4B3D41&bg_color=FFFFFF" />
+  </picture>
+</a>
+
+</div>
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+
+<a href="https://sivakumar.tech"><img src="https://img.shields.io/badge/Portfolio-BB8793?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/sivakumar986"><img src="https://img.shields.io/badge/LinkedIn-28212A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+<a href="https://instagram.com/siva.moments"><img src="https://img.shields.io/badge/Instagram-28212A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+<a href="mailto:sivakumar986@outlook.com"><img src="https://img.shields.io/badge/Email-28212A?style=for-the-badge&logo=microsoftoutlook&logoColor=0078D4" alt="Email" /></a>
+
+</div>
+
+---
+
+<div align="center">
+
+**Designed and built by Derangula Siva Kumar**
+
+</div>
