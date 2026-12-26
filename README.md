@@ -144,10 +144,7 @@ My portfolio brings together selected projects, AWS practical labs, internship e
 <h1 align="center">📬 Connect With Me</h1>
 
 <p align="center">
-<a href="https://sivakumar.tech"><img src="https://img.shields.io/badge/PORTFOLIO-28212A?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" width="150" height="36"></a>&nbsp;&nbsp;
-<a href="https://linkedin.com/in/sivakumar986"><img src="https://img.shields.io/badge/LINKEDIN-28212A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" width="150" height="36"></a>&nbsp;&nbsp;
-<a href="https://instagram.com/siva.moments"><img src="https://img.shields.io/badge/INSTAGRAM-28212A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" width="150" height="36"></a>&nbsp;&nbsp;
-<a href="mailto:sivakumar986@outlook.com"><img src="https://img.shields.io/badge/EMAIL-28212A?style=for-the-badge&logo=microsoftoutlook&logoColor=0078D4" alt="Email" width="150" height="36"></a>
+<a href="https://sivakumar.tech"><img src="./assets/contact-links/portfolio.svg" width="180" height="48" alt="Portfolio"></a> &nbsp; <a href="https://linkedin.com/in/sivakumar986"><img src="./assets/contact-links/linkedin.svg" width="180" height="48" alt="LinkedIn"></a> &nbsp; <a href="https://instagram.com/siva.moments"><img src="./assets/contact-links/instagram.svg" width="180" height="48" alt="Instagram"></a> &nbsp; <a href="mailto:sivakumar986@outlook.com"><img src="./assets/contact-links/email.svg" width="180" height="48" alt="Email"></a>
 </p>
 
 ---

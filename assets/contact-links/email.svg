@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48">
+  <rect x=".5" y=".5" width="179" height="47" rx="10" fill="#241D23"/>
+  <g transform="translate(11 8)">
+      <rect x="9" y="4" width="22" height="25" rx="3" fill="#0078D4"/>
+      <path d="M10 10 L20 17 L30 10" fill="none" stroke="#B9E3FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10 24 L17 18 M30 24 L23 18" fill="none" stroke="#D9F0FF" stroke-width="2.1" stroke-linecap="round"/>
+      <rect x="1" y="7" width="17" height="20" rx="3" fill="#005A9E"/>
+      <path d="M5 13.5 C5 10.9 6.7 9.3 9.5 9.3 C12.2 9.3 14 11 14 13.5 V20.3 C14 23 12.2 24.7 9.5 24.7 C6.7 24.7 5 23 5 20.3 Z M8 13.8 V20 C8 21.4 8.5 22.2 9.5 22.2 C10.5 22.2 11 21.4 11 20 V13.8 C11 12.5 10.5 11.7 9.5 11.7 C8.5 11.7 8 12.5 8 13.8 Z" fill="#FFFFFF"/>
+    </g>
+  <text x="58" y="30.5" fill="#F5F2F4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">Email</text>
+</svg>
